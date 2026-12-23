@@ -439,6 +439,7 @@ after libswsscommon deb make.
 #define STATE_VLAN_MEMBER_TABLE_NAME                "VLAN_MEMBER_TABLE"
 #define STATE_INTERFACE_TABLE_NAME                  "INTERFACE_TABLE"
 #define STATE_FDB_TABLE_NAME                        "FDB_TABLE"
+#define STATE_NEIGH_TABLE_NAME                      "NEIGH_TABLE"
 #define STATE_WARM_RESTART_TABLE_NAME               "WARM_RESTART_TABLE"
 #define STATE_WARM_RESTART_ENABLE_TABLE_NAME        "WARM_RESTART_ENABLE_TABLE"
 #define STATE_VRF_TABLE_NAME                        "VRF_TABLE"
